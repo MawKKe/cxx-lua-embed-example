@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
 
-project(luajit_embed_example LANGUAGES C CXX)
+project(lue_embed_example LANGUAGES C CXX)
 
 add_subdirectory(vendor/lua)
 
