@@ -1,13 +1,6 @@
 #include <cstdio>
 
-extern "C" {
-// For some reason the Lua headers don't properly wrap the
-// declarations in extern "C" when included in a C++ mode,
-// so we have to do it ourselves.
-#include <lua.h>
-#include <lauxlib.h>
-#include <lualib.h>
-}
+#include <lua.hpp>
 
 namespace {
 int api_echo(lua_State *L)
