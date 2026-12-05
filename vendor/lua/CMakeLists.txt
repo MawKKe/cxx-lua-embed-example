@@ -1,13 +1,25 @@
+# Copyright 2026 Markus Holmström (MawKKe)
+# SPDX-License-Identifier: Apache-2.0
+# Licensed under the Apache License, Version 2.0; see ../../LICENSE.
+
+# The Lua source archive release (referenced by LUA_ARCHIVE below) is
+# published by Lua.org. See https://www.lua.org/license.html.
+#
+# The archive was embedded/vendored into this repository purely for
+# convenience - this repository claims now ownership of the Lua source
+# code or related release artifacts.
+
+
 # Custom CMake target definition for liblua.a
 #
 # Based on the Lua 5.5.1 src/Makefile build definitions, but adapted for CMake.
-#
-# Archive downloaded from https://www.lua.org/download.html
 #
 # Usage:
 #    add_subdirectory(<path/to/this/directory>)
 #    add_executable(foo main.c)
 #    target_link_libraries(foo PRIVATE lua)
+#
+
 
 set(LUA_ARCHIVE "lua-5.5.1.tar.gz")
 set(LUA_EXTRACT_SENTINEL "${CMAKE_CURRENT_BINARY_DIR}/sentinel.txt")
