@@ -1,0 +1,4 @@
+build/
+out/
+.*.sw[mnop]
+.DS_Store
